@@ -126,17 +126,6 @@ cart_guest
 
 ---
 
-## Screenshots
-
-Add your project screenshots here.
-
-Example:
-
-```md
-![Home Page](./screenshots/home.png)
-```
-
----
 
 ## Future Improvements
 
