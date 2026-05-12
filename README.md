@@ -1,16 +1,154 @@
-# React + Vite
+# React E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern e-commerce frontend website built using ReactJS.  
+This project features product browsing, authentication, shopping cart functionality, checkout simulation, and responsive UI design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+🔗 https://your-vercel-link.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Demo Account
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You can use the following account to login:
+
+```bash
+Username: emilys
+Password: emilyspass
+```
+
+---
+
+## Features
+
+- Authentication Login
+- Product List
+- Product Detail Page
+- Add to Cart
+- Cart Management
+- Quantity Increment & Decrement
+- Select Product for Checkout
+- Checkout Simulation
+- Responsive Design
+- Loading Skeleton
+- Local Storage Cart
+- Toast Notification using Sonner
+
+---
+
+## Tech Stack
+
+- ReactJS
+- React Router DOM
+- Tailwind CSS
+- Axios
+- TanStack Query / React Query
+- Sonner
+- DummyJSON API
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/your-repository.git
+```
+
+Go to project folder:
+
+```bash
+cd your-repository
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## API
+
+This project uses:
+
+https://dummyjson.com
+
+---
+
+## Project Structure
+
+```bash
+src
+│
+├── components
+├── hooks
+├── layouts
+├── pages
+├── routes
+├── services
+├── utils
+└── assets
+```
+
+---
+
+## Cart System
+
+This project uses:
+- API for products and authentication
+- Local Storage for shopping cart persistence
+
+Each user has separate cart storage:
+
+```bash
+cart_userId
+```
+
+Example:
+
+```bash
+cart_1
+cart_2
+cart_guest
+```
+
+---
+
+## Screenshots
+
+Add your project screenshots here.
+
+Example:
+
+```md
+![Home Page](./screenshots/home.png)
+```
+
+---
+
+## Future Improvements
+
+- Real payment integration
+- Wishlist feature
+- Order history
+- Dark mode
+- Product search & filter
+- Backend integration
+
+---
+
+## Author
+
+Made with ❤️ by Fahri Ilman
